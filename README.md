@@ -1,4 +1,4 @@
-# <Competition Name>
+# Predicting Employee Attrition
 
 [![Kaggle](https://img.shields.io/badge/Kaggle-Competition-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/competitions/<slug>)
 
@@ -9,11 +9,12 @@
 | | |
 |---|---|
 | **Competition** | [<Competition Name>](https://www.kaggle.com/competitions/<slug>) |
-| **Type** | <Featured / Playground / Research / Getting Started> |
-| **Task** | <e.g. binary classification, regression, time series> |
-| **Metric** | <e.g. AUC, RMSE, MAP@5> |
-| **Start / End** | <YYYY-MM-DD> / <YYYY-MM-DD> |
-| **Team** | <solo / team name> |
+| **Type** | Playground |
+| **Task** | Binary classification |
+| **Metric** | ROC AUC |
+| **Start / End** | 2026-12-01 / 2026-12-31 |
+| **Join Date** | 2026-12-14 |
+| **Team** | solo |
 
 ## Final Result
 
